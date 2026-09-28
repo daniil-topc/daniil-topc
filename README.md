@@ -1,34 +1,47 @@
 <div align="center">
 
-# Daniil
+# Hi, I'm Daniil 👋
 
 ### Frontend Developer · JavaScript
 
-Creating modern, responsive and user-friendly websites.
+I turn Figma designs into responsive websites and build interactive web interfaces.
 
 </div>
 
 ---
 
-## 🚀 Stack
+## 🚀 Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,webstorm,figma" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,webstorm,figma" alt="HTML, CSS, JavaScript, Git, GitHub, WebStorm and Figma" />
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+## 👨‍💻 About Me
 
-- Frontend Developer
-- Building responsive websites from Figma
-- Working with HTML, CSS and JavaScript
-- Using WebStorm as my main IDE
-- Git & GitHub for version control
-- Currently improving my frontend skills
-- Open to freelance projects
+- I build responsive websites from Figma designs
+- I work with HTML, CSS and JavaScript
+- I use WebStorm as my main IDE
+- I use Git and GitHub to manage my projects
+- I'm improving my frontend skills through hands-on projects
+- I'm open to freelance work
+
+---
+
+## 🚧 Currently Working On
+
+### 🍳 [FoodieLand](https://github.com/daniil-topc/FoodieLand)
+
+A responsive recipe website built from a Figma design.
+
+**Stack:** HTML · CSS · JavaScript · Figma
+
+The project includes pages for recipes, blog posts and contact information. I'm currently working on the recipe detail page: building its hero section, displaying cooking and nutrition information, refining the responsive layout, and adding Print and Share interactions.
+
+*Work in progress.*
 
 ---
 
@@ -36,7 +49,7 @@ Creating modern, responsive and user-friendly websites.
 
 ### 🪑 DudeShape
 
-Responsive furniture landing page built from a Figma design.
+A responsive furniture landing page built from a Figma design.
 
 **Stack:** HTML · CSS · JavaScript · Figma
 
@@ -45,20 +58,17 @@ Responsive furniture landing page built from a Figma design.
 - Search panel
 - Favorite buttons
 - Form interactions
-- CSS Grid & Flexbox
+- CSS Grid and Flexbox
 
-[Live Demo](https://daniil-topc.github.io/DudeShape-WebSite/) ·
-[GitHub](https://github.com/daniil-topc/DudeShape-WebSite)
-
----
+[Live Demo](https://daniil-topc.github.io/DudeShape-WebSite/) · [GitHub](https://github.com/daniil-topc/DudeShape-WebSite)
 
 ### 🤖 SyntaxGuard — AI Code Reviewer
 
-AI-powered tool for reviewing source code, finding issues and suggesting improvements.
+A tool for reviewing source code, identifying issues and suggesting improvements.
 
 **Stack:** React · TypeScript · AI
 
-- AI code analysis
+- AI-powered code analysis
 - Code quality scoring
 - Issue detection
 - Improvement suggestions
@@ -67,26 +77,22 @@ AI-powered tool for reviewing source code, finding issues and suggesting improve
 
 [GitHub](https://github.com/daniil-topc/AI-Code-Reviewer)
 
----
-
 ### ✅ HabitLink
 
-Personal habit tracker built as a Progressive Web App.
+A personal habit tracker built as a Progressive Web App.
 
 - Create and edit habits
 - Track daily progress
-- Streaks and achievements
-- LocalStorage data persistence
-- Offline support
-- JSON import/export
+- View streaks and achievements
+- Save data with LocalStorage
+- Use the app offline
+- Import and export data as JSON
 
 [GitHub](https://github.com/daniil-topc/HabitLInk----free-)
 
----
-
 ### 💱 Currency Converter
 
-Currency converter Progressive Web App.
+A currency converter built as a Progressive Web App.
 
 **Stack:** Next.js
 
@@ -96,42 +102,16 @@ Currency converter Progressive Web App.
 
 ## 🌐 Other Projects
 
-### 🎧 AudioTech Store
-
-[GitHub](https://github.com/daniil-topc/AudioTech-Store)
-
-### 🏋️ KROPP FITNESS
-
-[GitHub](https://github.com/daniil-topc/KROPP-FITNESS)
-
-### 🎓 College Website
-
-[GitHub](https://github.com/daniil-topc/College-WebSite)
-
-### 🏎️ Max Verstappen Website
-
-[GitHub](https://github.com/daniil-topc/Cite-about-Max-Verstappen)
-
-### 👤 Profile Card
-
-[GitHub](https://github.com/daniil-topc/Card-profile)
-
-### ❓ FAQ
-
-[GitHub](https://github.com/daniil-topc/FAQ)
-
----
-
-## 🚧 Currently Working On
-
-### 🍳 Foodieland
-
-Responsive recipe website based on a Figma design.
+- [🎧 AudioTech Store](https://github.com/daniil-topc/AudioTech-Store)
+- [🏋️ KROPP FITNESS](https://github.com/daniil-topc/KROPP-FITNESS)
+- [🎓 College Website](https://github.com/daniil-topc/College-WebSite)
+- [🏎️ Max Verstappen Website](https://github.com/daniil-topc/Cite-about-Max-Verstappen)
+- [👤 Profile Card](https://github.com/daniil-topc/Card-profile)
+- [❓ FAQ](https://github.com/daniil-topc/FAQ)
 
 ---
 
 ## 📫 Contact
 
-Instagram: `@frontend_dev`
-
-GitHub: `@daniil-topc`
+- Instagram: `@frontend_dev`
+- GitHub: [@daniil-topc](https://github.com/daniil-topc)
