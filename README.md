@@ -33,19 +33,35 @@ I turn Figma designs into responsive websites and build interactive web interfac
 
 ## 🚧 Currently Working On
 
-### 🍳 [FoodieLand](https://github.com/daniil-topc/FoodieLand)
+### 🏡 Estatein
 
-A responsive recipe website built from a Figma design.
+A responsive real estate website built from a Figma design.
 
 **Stack:** HTML · CSS · JavaScript · Figma
 
-The project includes pages for recipes, blog posts and contact information. I'm currently working on the recipe detail page: building its hero section, displaying cooking and nutrition information, refining the responsive layout, and adding Print and Share interactions.
+I'm building the homepage, including a sticky header, mobile navigation, hero section, property listings, client testimonials and FAQ cards. The project also includes interactive card tilt effects, locally hosted fonts and optimized responsive images.
 
 *Work in progress.*
+
+[Live Demo](https://daniil-topc.github.io/Estatein/) · [GitHub](https://github.com/daniil-topc/Estatein)
 
 ---
 
 ## 🔥 Featured Projects
+
+### 🍳 FoodieLand
+
+A completed responsive recipe website built from a Figma design.
+
+**Stack:** HTML · CSS · JavaScript · Figma
+
+- Responsive layouts
+- Recipe pages with cooking and nutrition information
+- Blog listing and individual posts
+- Contact and about pages
+- Mobile navigation
+
+[GitHub](https://github.com/daniil-topc/FoodieLand)
 
 ### 🪑 DudeShape
 
