@@ -31,23 +31,21 @@ I turn Figma designs into responsive websites and build interactive web interfac
 
 ---
 
-## 🚧 Currently Working On
+## 🔥 Featured Projects
 
 ### 🏡 Estatein
 
-A responsive real estate website built from a Figma design.
+A completed responsive real estate website built from a Figma design.
 
 **Stack:** HTML · CSS · JavaScript · Figma
 
-I'm building the homepage, including a sticky header, mobile navigation, hero section, property listings, client testimonials and FAQ cards. The project also includes interactive card tilt effects, locally hosted fonts and optimized responsive images.
-
-*Work in progress.*
+- Sticky header and mobile navigation
+- Hero section and property listings
+- Client testimonials and FAQ cards
+- Interactive card tilt effects
+- Locally hosted fonts and optimized responsive images
 
 [Live Demo](https://daniil-topc.github.io/Estatein/) · [GitHub](https://github.com/daniil-topc/Estatein)
-
----
-
-## 🔥 Featured Projects
 
 ### 🍳 FoodieLand
 
