@@ -38,7 +38,8 @@ const daniil = {
       <br/><br/>
       ✅ Design tokens, self-hosted fonts, modular CSS reset<br/>
       ✅ Responsive header with a mobile tab bar<br/>
-      🔨 Hero section with the film of the week<br/>
+      ✅ Hero section with the film of the week<br/>
+      🔨 "Popular now" section with movie cards<br/>
       ⏳ Catalog with search and filters<br/>
       ⏳ Movie page with cast and trailer<br/>
       ⏳ Watchlists saved in localStorage, hash routing
